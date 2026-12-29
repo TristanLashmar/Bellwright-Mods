@@ -1,11 +1,11 @@
--- GroupTravelServer: companions come along when a player fast travels from a normal signpost.
+-- Group_Fast_Travel: companions come along when a player fast travels from a normal signpost.
 -- Runs on the server only; players install nothing. Needs UE4SS v4.0.0 on a Windows dedicated server.
 --
 -- Signposts are left exactly as they are. Players' games send an ordinary "take me to this sign" request;
 -- this script then asks the game's own group travel code to bring the companions standing next to that player.
 -- Other players are never moved. Edits no game files. Results are written to ue4ss\UE4SS.log.
 
-local TAG = "[GroupTravelServer] "
+local TAG = "[Group_Fast_Travel] "
 local BROKER = "/Script/Mist.MistDataBrokerPlayerComponent:"
 local DEFAULT_RADIUS = 1500.0 -- 15 m, the game's own signpost range
 
