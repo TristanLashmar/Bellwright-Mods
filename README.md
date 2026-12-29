@@ -5,7 +5,7 @@ Two mods for Bellwright dedicated servers. Both are installed on the server only
 | Mod | What it does |
 |---|---|
 | **GroupTravelServer** | Your companions come with you when you fast travel from an ordinary signpost. |
-| **Villager Fast Travel** (`VillagerSignposts`) | Villagers in your settlements use the signposts on long walks. |
+| **Villager Fast Travel** (`Villager_Fast_Travel`) | Villagers in your settlements use the signposts on long walks. |
 
 They are independent, so you can use either or both. Both are in beta. They edit no game files.
 
@@ -26,14 +26,14 @@ Not tested: Linux/Proton servers, single player, or co-op hosted from inside the
    MajorVersion = 5
    MinorVersion = 7
    ```
-4. Copy the `GroupTravelServer` and/or `VillagerSignposts` folder from this repository into `ue4ss\Mods`.
+4. Copy the `GroupTravelServer` and/or `Villager_Fast_Travel` folder from this repository into `ue4ss\Mods`.
 5. Replace the contents of `ue4ss\Mods\mods.txt` with a line for each mod you copied:
    ```
    GroupTravelServer : 1
-   VillagerSignposts : 1
+   Villager_Fast_Travel : 1
    ```
    The other mods listed there come with UE4SS and are not needed on a server. If you already use UE4SS mods, keep your list and add these lines.
-6. Start the server. `ue4ss\UE4SS.log` should contain `[GroupTravelServer] Loaded` and/or `[VillagerSignposts] Loaded`.
+6. Start the server. `ue4ss\UE4SS.log` should contain `[GroupTravelServer] Loaded` and/or `[Villager_Fast_Travel] Loaded`.
 
 On a rented server, do the same through your host's file manager or SFTP. Some hosts do not allow extra DLL files.
 
@@ -48,7 +48,7 @@ Stand by a signpost with your squad beside you and fast travel as usual. Living 
 
 ## Villager Fast Travel
 
-The folder and log name for this mod is `VillagerSignposts`.
+The folder and log name for this mod is `Villager_Fast_Travel`.
 
 When signposts would make a villager's trip at least 75 m shorter, the villager first walks as far as the nearest signpost would be, then continues from the signpost nearest the destination.
 
@@ -60,7 +60,7 @@ When signposts would make a villager's trip at least 75 m shorter, the villager 
 Each trip is logged, for example:
 
 ```
-[VillagerSignposts] <name> took the signposts: 1779 m left to walk is now 309 m
+[Villager_Fast_Travel] <name> took the signposts: 1779 m left to walk is now 309 m
 ```
 
 ## Switch off or remove

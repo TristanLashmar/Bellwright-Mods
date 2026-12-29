@@ -1,4 +1,4 @@
--- VillagerSignposts: villagers in player settlements use fast travel signposts on long walks.
+-- Villager_Fast_Travel: villagers in player settlements use fast travel signposts on long walks.
 -- Runs on the server only; players install nothing. Needs UE4SS v4.0.0 on a Windows dedicated server.
 --
 -- A villager still pays for the walk to the nearest signpost: after covering that distance towards the goal, they
@@ -6,7 +6,7 @@
 -- Only villagers with no player nearby are moved (the game runs those in a simple "background" mode).
 -- Edits no game files. Results are written to ue4ss\UE4SS.log.
 
-local TAG = "[VillagerSignposts] "
+local TAG = "[Villager_Fast_Travel] "
 local TICK_MS = 3000
 local MIN_SAVING = 75       -- metres a trip must get shorter by
 local PLAYER_DISTANCE = 150 -- metres; never arrive at a signpost with a player this close
