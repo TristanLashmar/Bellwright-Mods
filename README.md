@@ -4,7 +4,7 @@ Two mods for Bellwright dedicated servers. Both are installed on the server only
 
 | Mod | What it does |
 |---|---|
-| **Group Fast Travel** (`Group_Fast_Travel`) | Your companions come with you when you fast travel from an ordinary signpost. |
+| **Companion Fast Travel** (`Companion_Fast_Travel`) | Your companions come with you when you fast travel from an ordinary signpost. |
 | **Villager Fast Travel** (`Villager_Fast_Travel`) | Villagers in your settlements use the signposts on long walks. |
 
 They are independent, so you can use either or both. Both are in beta. They edit no game files.
@@ -26,20 +26,20 @@ Not tested: Linux/Proton servers, single player, or co-op hosted from inside the
    MajorVersion = 5
    MinorVersion = 7
    ```
-4. Copy the `Group_Fast_Travel` and/or `Villager_Fast_Travel` folder from this repository into `ue4ss\Mods`.
+4. Copy the `Companion_Fast_Travel` and/or `Villager_Fast_Travel` folder from this repository into `ue4ss\Mods`.
 5. Replace the contents of `ue4ss\Mods\mods.txt` with a line for each mod you copied:
    ```
-   Group_Fast_Travel : 1
+   Companion_Fast_Travel : 1
    Villager_Fast_Travel : 1
    ```
    The other mods listed there come with UE4SS and are not needed on a server. If you already use UE4SS mods, keep your list and add these lines.
-6. Start the server. `ue4ss\UE4SS.log` should contain `[Group_Fast_Travel] Loaded` and/or `[Villager_Fast_Travel] Loaded`.
+6. Start the server. `ue4ss\UE4SS.log` should contain `[Companion_Fast_Travel] Loaded` and/or `[Villager_Fast_Travel] Loaded`.
 
 On a rented server, do the same through your host's file manager or SFTP. Some hosts do not allow extra DLL files.
 
-## Group Fast Travel
+## Companion Fast Travel
 
-The folder and log name for this mod is `Group_Fast_Travel`.
+The folder and log name for this mod is `Companion_Fast_Travel`.
 
 Stand by a signpost with your squad beside you and fast travel as usual. Living members of a player squad within signpost range (normally 15 m) are brought along. They appear as the loading screen closes, or just after.
 
