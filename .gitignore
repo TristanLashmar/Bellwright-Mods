@@ -1,0 +1,6 @@
+# Only the mods and their README belong here. Server scripts, backups and logs stay on this PC.
+/*
+!/.gitignore
+!/README.md
+!/GroupTravelServer/
+!/VillagerSignposts/
