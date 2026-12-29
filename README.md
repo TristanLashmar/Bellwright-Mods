@@ -73,3 +73,7 @@ A game update can stop the mods working, or stop the server starting. If that ha
 ## Reporting a problem
 
 Include what happened, how many players were online, and the mod's lines from `ue4ss\UE4SS.log`. The full server log can contain player names and addresses, so do not post it publicly.
+
+## Licence
+
+Made by Tristan Lashmar and released under the [MIT License](LICENSE). You may use, change and share these mods, as long as you keep the copyright and licence notice.
