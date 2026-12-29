@@ -5,7 +5,7 @@ Two mods for Bellwright dedicated servers. Both are installed on the server only
 | Mod | What it does |
 |---|---|
 | **GroupTravelServer** | Your companions come with you when you fast travel from an ordinary signpost. |
-| **VillagerSignposts** | Villagers in your settlements use the signposts on long walks. |
+| **Villager Fast Travel** (`VillagerSignposts`) | Villagers in your settlements use the signposts on long walks. |
 
 They are independent, so you can use either or both. Both are in beta. They edit no game files.
 
@@ -46,7 +46,9 @@ Stand by a signpost with your squad beside you and fast travel as usual. Living 
 - Any player's squad members within range come along, including a friend's.
 - The mod never asks the game to move other players.
 
-## VillagerSignposts
+## Villager Fast Travel
+
+The folder and log name for this mod is `VillagerSignposts`.
 
 When signposts would make a villager's trip at least 75 m shorter, the villager first walks as far as the nearest signpost would be, then continues from the signpost nearest the destination.
 
